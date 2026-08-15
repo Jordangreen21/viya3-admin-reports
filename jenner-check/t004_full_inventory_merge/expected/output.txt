@@ -1,0 +1,7 @@
+
+  Obs                                                                     uri          tableName        type  library      id              dataLabel                                                               projectID         name  createdBy           createdDate      lastModifiedDate
+-----  ----------------------------------------------------------------------  -----------------  ----------  -------  ------  ---------------------  ----------------------------------------------------------------------  -----------  ---------  --------------------  --------------------
+    1                                                                          sales_fact                     cleanup  a1b2c3  cleanup.sales_fact
+    2                                                                          salesops_snapshot              ops      d4e5f6  ops.salesops_snapshot
+    3  /analyticsGateway/projects/p001                                         churn_train        supervised  cleanup  p001    cleanup.churn_train    /analyticsGateway/projects/p001                                         Churn_Model  jgreen     2021-01-20T08:00:00Z  2021-02-14T09:15:00Z
+

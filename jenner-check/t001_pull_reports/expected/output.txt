@@ -1,0 +1,7 @@
+
+  Obs                                                                                                 rptID      id             name  createdBy           createdDate      lastModifiedDate    type  rptPath
+-----  ----------------------------------------------------------------------------------------------------  ------  ---------------  ---------  --------------------  --------------------  ------  -------
+    1  /reports/reports/a1b2c3                                                                               a1b2c3  Quarterly_Sales  jgreen     2021-01-15T10:00:00Z  2021-03-02T11:20:00Z  Report        .
+    2  /reports/reports/d4e5f6                                                                               d4e5f6  Server_Health    opsuser    2021-02-01T09:30:00Z  2021-02-01T09:30:00Z  Report        .
+    3  /reports/reports/g7h8i9                                                                               g7h8i9  User_Audit       jgreen     2021-04-11T14:05:00Z  2021-06-19T08:45:00Z  Report        .
+

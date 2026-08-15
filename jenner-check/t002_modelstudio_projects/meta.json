@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_modelstudio_projects",
+  "source_file": "Content_Cleanup/pull_ModelStudio_Projects.sas",
+  "source_blob_sha": "435e7e4cd4d2bbdff4d9725346f9605ee914438d",
+  "source_commit": "03c141240a7e57170e0e01723032a1abd7964bc2",
+  "notes": "Original pulls Model Studio projects via PROC HTTP + JSON libname against the live /analyticsGateway/projects Viya REST endpoint; replaced here with a small mock dataset shaped like the returned item collection. The projectID construction and the scan()-based split of dataLabel into library/tableName are unmodified from the original."
+}

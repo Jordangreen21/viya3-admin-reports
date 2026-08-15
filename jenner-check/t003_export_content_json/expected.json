@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-15T00:00:00Z",
+  "_captured_run_id": "r_9bd65c3fa1d44718b322705aea90840d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote test (1 rows, 1 columns).",
+    "{\"name\":\"Quarterly_Sales_Report\", \"items\":[\"/reports/reports/a1b2c3\"], \"options\":{\"includeRules\":true}}"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

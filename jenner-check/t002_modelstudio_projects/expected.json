@@ -1,0 +1,11 @@
+{
+  "_captured_at": "2026-08-15T00:00:00Z",
+  "_captured_run_id": "r_17576c0ae00349bbb79a7c04c0f59069",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote rptFile_items (3 rows, 7 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

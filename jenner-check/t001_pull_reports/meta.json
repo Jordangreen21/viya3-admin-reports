@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pull_reports",
+  "source_file": "Content_Cleanup/pull_Reports.sas",
+  "source_blob_sha": "e8fe4efd12772f15465503ae43be8e8bd13dabbf",
+  "source_commit": "03c141240a7e57170e0e01723032a1abd7964bc2",
+  "notes": "Original pulls the Viya report collection via PROC HTTP + JSON libname against a live SAS Viya 3.x REST API (oauth_bearer=sas_services); that call is replaced here with two small mock datasets shaped like the REST responses (report items, folder ancestors). The rptID construction, the %VA_Report_Path macro (folder-path lookup via PROC SQL + resolve()), the call execute() driver, and the final PROC SORT are unmodified from the original."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_export_content_json",
+  "source_file": "Content_Cleanup/Export_Content.sas",
+  "source_blob_sha": "a0e7d37fea66a37d9d61296d80ebfa93320cd304",
+  "source_commit": "03c141240a7e57170e0e01723032a1abd7964bc2",
+  "notes": "Original script builds a Viya transfer-export-job request body, POSTs it to a live Viya server, polls for completion, and streams back the resulting package via a filesrvc FILENAME bound to the SAS Job Execution Service context (&SYS_JES_JOB_URI) -- none of that is reproducible outside a live Viya install. This bundle isolates the one piece that is pure DATA step logic and needs no live system: the cats()/quote() JSON request-body construction, unmodified from the original, with &contentName/&contentUri (normally supplied by the calling job) set to representative sample values."
+}

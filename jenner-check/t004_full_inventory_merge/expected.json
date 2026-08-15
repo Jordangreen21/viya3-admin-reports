@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-15T00:00:00Z",
+  "_captured_run_id": "r_89d6795b2d11405b95df7261b923f3fd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "\"Exist\"",
+    "\"DNE\"",
+    "NOTE: Wrote reportData_seed (2 rows, 3 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
