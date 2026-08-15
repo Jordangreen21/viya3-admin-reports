@@ -1,0 +1,7 @@
+
+  Obs                                                               projectID    id             name  createdBy           createdDate      lastModifiedDate             datalabel  library     tableName          type
+-----  ----------------------------------------------------------------------  ----  ---------------  ---------  --------------------  --------------------  --------------------  -------  ------------  ------------
+    1  /analyticsGateway/projects/p001                                         p001  Churn_Model      jgreen     2021-01-20T08:00:00Z  2021-02-14T09:15:00Z  cleanup.churn_train   cleanup  churn_train   supervised
+    2  /analyticsGateway/projects/p002                                         p002  Fraud_Detect     opsuser    2021-03-05T13:22:00Z  2021-03-05T13:22:00Z  cleanup.fraud_scored  cleanup  fraud_scored  supervised
+    3  /analyticsGateway/projects/p003                                         p003  Segment_Cluster  jgreen     2021-05-01T10:10:00Z  2021-05-30T16:40:00Z  sasdata.customer_seg  sasdata  customer_seg  unsupervised
+

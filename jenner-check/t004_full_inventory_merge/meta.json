@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_full_inventory_merge",
+  "source_file": "Content_Cleanup/create_full_inventory.sas",
+  "source_blob_sha": "0cd013e412c3c0c77943be9734055cca29f81b8d",
+  "source_commit": "03c141240a7e57170e0e01723032a1abd7964bc2",
+  "notes": "Original combines report + Model Studio inventories via two live REST-backed macros. This bundle focuses on %VA_Report_Data, which pulls per-report data-source detail from a live endpoint and branches on %sysfunc(exist(rcontent.datasources_casresource)); replaced the PROC HTTP + JSON libname with two mock datasources tables so BOTH branches of the macro fire (one report with a datasources_casresource node -> merge path -> 'Exist'; one without -> catx() fallback path -> 'DNE'), matching the two REST outcomes the original branches on. The exist() check, the merge, the catx() fallback, and the final Content / Content_Inventory assembly (coalescec(rptID, projectID)) are unmodified from the original. %VA_Report_Path is simplified in this bundle (folder-path lookup is already exercised in full in t001) to keep focus on the merge/exist() logic that is unique to this script."
+}
